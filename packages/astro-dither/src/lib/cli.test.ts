@@ -61,11 +61,11 @@ describe("astro-dither add", () => {
     writeFileSync(join(pnpmDir, "pnpm-lock.yaml"), "lockfileVersion: '9.0'");
     const res = run(["add", "image"], pnpmDir);
     expect(res.status).toBe(0);
-    expect(res.stdout).toContain("pnpm add @paper-design/shaders@0.0.82");
+    expect(res.stdout).toContain("pnpm add @paper-design/shaders@0.0.84");
 
     const npmDir = makeDir("npm");
     const res2 = run(["add", "image"], npmDir);
-    expect(res2.stdout).toContain("npm i @paper-design/shaders@0.0.82");
+    expect(res2.stdout).toContain("npm i @paper-design/shaders@0.0.84");
   });
 
   it("skips existing files without --force and overwrites with it", () => {

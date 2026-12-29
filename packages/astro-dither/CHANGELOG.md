@@ -10,6 +10,7 @@
 - `DitherEffect` takes `src` and uses the bundled land mask for `effect="globe"`, which used to fall back to a gradient.
 - Ordered effects use high float precision, which fixes broken noise on GPUs with a real medium precision. Surfaces that sample the same image share one texture.
 - Redrawn `aurora`, `waves`, `eclipse`, `metaballs` and `beams` fields. Their params are unchanged.
+- Update the pinned `@paper-design/shaders` dependency to 0.0.84. `DitherImage` now handles partly transparent images with premultiplied alpha, so soft edges can look different. Opaque images are unchanged.
 
 ## 0.1.0 - 2026-11-04
 
