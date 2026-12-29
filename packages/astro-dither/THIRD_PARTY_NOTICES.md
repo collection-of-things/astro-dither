@@ -1,6 +1,6 @@
 # Third-party notices
 
-## @paper-design/shaders 0.0.82
+## @paper-design/shaders 0.0.84
 
 The package and demo use Paper Shaders for animated shapes and image dithering.
 
